@@ -1,10 +1,38 @@
-## Car Price Prediction - Multiple Linear Regression
+# Car Price Prediction using Multiple Linear Regression
 
-Used car price prediction using ML. Solved underfitting by feature selection.
+## Project Overview
+Built a machine learning model to predict used car prices using Multiple Linear Regression.
 
-## Problem: Single LR with 'Brand' → R² = -185704 [Underfitting]
-## Solution: Correlation analysis → Selected Year, Mileage, Engine_Size
-## Result : Multiple LR → R² = 0.8622, MAE = ₹889
+## Problem
+Using only the **Brand** feature resulted in severe underfitting.
 
-## Tech Stack: Python, Pandas, Scikit-learn, Matplotlib
-## Learning : Underfitting, Feature Selection, Model Evaluation
+- R² Score: -185704
+
+## Solution
+Performed feature selection using correlation analysis and selected:
+
+- Year
+- Mileage
+- Engine_Size
+
+## Results
+
+- R² Score: **0.8622**
+- MAE: **₹889**
+
+## Tech Stack
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+
+## Learning Outcomes
+
+- Multiple Linear Regression
+- Feature Selection
+- Underfitting vs Overfitting
+- Model Evaluation
+
+
