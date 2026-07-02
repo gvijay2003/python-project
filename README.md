@@ -17,8 +17,10 @@ Performed feature selection using correlation analysis and selected:
 
 ## Results
 
-- R² Score: **0.8622**
-- MAE: **₹889**
+- R² Score: 0.8622
+- MAE: 889
+- MSE: 1137637.10
+
 
 ## Tech Stack
 
@@ -34,5 +36,6 @@ Performed feature selection using correlation analysis and selected:
 - Feature Selection
 - Underfitting vs Overfitting
 - Model Evaluation
+- Data Visualization
 
 
